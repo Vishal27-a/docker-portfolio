@@ -60,18 +60,17 @@ docker run -d -p 8090:80 --name portfolio-container portfolio:v1
 ```
 http://localhost:8090
 ```
+<img width="1897" height="917" alt="Screenshot 2026-07-06 122646" src="https://github.com/user-attachments/assets/6ed30a96-e10c-462b-8b1c-a31a69cf5410" />
 
 
-
-### Home Page
-
-Add screenshot here.
 
 ### Running Container
 
 Add docker ps screenshot here.
 
----
+---<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/0e44bd4b-0aa6-4279-a3f3-1e8a2b8479a0" />
+
+
 
 ## 📚 Docker Concepts Covered
 
